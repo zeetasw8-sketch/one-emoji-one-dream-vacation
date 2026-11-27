@@ -21,3 +21,9 @@ One emoji (1 character): the dream vacation, as a postcard.
 - `line.txt` — the entry, exactly as submitted.
 - `main.ts` — reads `line.txt`, checks the 8-character gate (counted in
   code points, so one emoji counts as one), writes `/output/entry.txt`.
+
+## Verification
+
+- `main.ts` run locally writes `/output/entry.txt` byte-for-byte from
+  `line.txt`: 🏝 (U+1F3DD), 1 code point, no trailing newline.
+- Gate: 1-8 characters, UTF-8, not only whitespace — passes.
